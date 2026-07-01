@@ -16,4 +16,14 @@ document.addEventListener('DOMContentLoaded', function() {
     if (urlParams.get('status') === 'success') {
         alert('Registration Successful! Our team will contact you soon.');
     }
+    // Initialize Hero Carousel to auto-slide
+    const heroCarouselElement = document.querySelector('#heroCarousel');
+    if (heroCarouselElement && typeof bootstrap !== 'undefined') {
+        const carousel = new bootstrap.Carousel(heroCarouselElement, {
+            interval: 3000,
+            pause: false,
+            ride: 'carousel'
+        });
+        carousel.cycle();
+    }
 });

@@ -10,7 +10,7 @@ $course_result = $conn->query($course_query);
 <!-- Page Header -->
 <section class="page-header text-center text-white">
     <div class="container animate__animated animate__fadeIn">
-        <h1 class="fw-bold">Master Your Skills</h1>
+        <h1 class="fw-bold hero-title">Master Your Skills</h1>
         <p class="lead">Discover our wide range of world-class professional courses.</p>
     </div>
 </section>
