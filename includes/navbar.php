@@ -1,7 +1,7 @@
 <nav class="navbar navbar-expand-lg sticky-top main-navbar">
     <div class="container">
         <a class="navbar-brand animate__animated animate__fadeInLeft d-flex align-items-center" href="index.php">
-            <div class="brand-logo-container me-2" style="width: 40px; height: 40px; background: url('assets/images/logo.png?v=6') no-repeat center; background-size: contain; border-radius: 50%; border: 1.5px solid #4e54c8; flex-shrink: 0; transition: all 0.3s ease;"></div>
+            <div class="brand-logo-container me-2" style="width: 40px; height: 40px; background: url('assets/images/logo.jpeg?v=6') no-repeat center; background-size: contain; border-radius: 50%; border: 1.5px solid #D4AF37; flex-shrink: 0; transition: all 0.3s ease;"></div>
             <span class="brand-text">YOOGAM</span>
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">

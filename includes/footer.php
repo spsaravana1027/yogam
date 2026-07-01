@@ -3,7 +3,7 @@
         <div class="row g-4">
             <div class="col-lg-4 col-md-6">
                 <a class="navbar-brand mb-3 d-flex align-items-center" href="index.php">
-                    <div class="brand-logo-container me-2" style="width: 40px; height: 40px; background: url('assets/images/logo.png?v=6') no-repeat center; background-size: contain; border-radius: 50%; border: 1.5px solid #ffffff; flex-shrink: 0; transition: all 0.3s ease;"></div>
+                    <div class="brand-logo-container me-2" style="width: 40px; height: 40px; background: url('assets/images/logo.jpeg?v=6') no-repeat center; background-size: contain; border-radius: 50%; border: 1.5px solid #D4AF37; flex-shrink: 0; transition: all 0.3s ease;"></div>
                     <span class="brand-text text-white">YOOGAM</span>
                 </a>
                 <p class="footer-desc">Your gateway to world-class learning. From Music and Dance to Software and Tech, we help you master the skills of the future.</p>
